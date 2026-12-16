@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+let units=Number(prompt("Enter electricity units"));
+if(units>=100){
+    if(units>=300){
+        console.log("Usage Category = High Usage");
+    }
+    else{
+        if(units>=200){
+            console.log("Usage Category = Moderate Usage");
+        }
+        else{
+            console.log("Usage Category = Normal Usage");
+        }
+    }
+}
+else{
+    console.log("Usage Category = Low Usage");
+}
+</script>
+</body>
+</html>

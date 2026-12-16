@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+let age=Number(prompt("Enter your age"));
+let weight=Number(prompt("Enter your weight"));
+let goal=prompt("Enter your goal");
+if(age>=18){
+    if(weight>=80){
+        if(goal=="weight loss"){
+            console.log("Plan = Cardio Plan");
+        }
+        else{
+            console.log("Plan = Strength Plan");
+        }
+    }
+    else{
+        console.log("Plan = General Fitness Plan");
+    }
+}
+else{
+    console.log("Plan = Not Allowed");
+}
+</script>
+</body>
+</html>

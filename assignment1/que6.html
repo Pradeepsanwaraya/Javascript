@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+<script>
+let balance=Number(prompt("Enter account balance"));
+let amount=Number(prompt("Enter withdrawal amount"));
+let pin=prompt("Enter PIN status (correct/incorrect)");
+if(balance>=amount){
+    if(amount<=10000){
+        if(pin=="correct"){
+            console.log("Transaction Successful");
+        }
+        else{
+            console.log("Invalid PIN");
+        }
+    }
+    else{
+        console.log("Limit Exceeded");
+    }
+}
+else{
+    console.log("Insufficient Balance");
+}
+</script>
+</body>
+</html>
